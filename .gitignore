@@ -1,0 +1,14 @@
+# 압축 백업본 (원본 폴더가 이미 버전관리됨)
+*.zip
+
+# Windows / macOS 시스템 파일
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Office 임시 잠금 파일 (문서를 열어둘 때 생김)
+~$*
+
+# 에디터 / 도구 설정
+.vscode/
+.claude/settings.local.json
